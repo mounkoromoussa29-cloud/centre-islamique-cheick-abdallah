@@ -1,0 +1,1172 @@
+
+/* ==========================================
+   CENTRE DE FORMATION ISLAMIQUE
+   CHEICK ABDALLAH MATROURD
+   DESIGN VERT - BLANC - DORÉ
+========================================== */
+
+/* VARIABLES */
+:root {
+    --vert: #07583f;
+    --vert-fonce: #03452f;
+    --vert-clair: #eaf4ed;
+    --or: #d6ad50;
+    --or-clair: #f5df9e;
+    --blanc: #ffffff;
+    --gris: #666666;
+    --fond: #faf9f4;
+    --ombre: 0 5px 20px rgba(0, 0, 0, 0.09);
+}
+
+/* INITIALISATION */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--fond);
+    color: #222;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+}
+
+/* BARRE SUPÉRIEURE */
+.topbar {
+    background: var(--vert-fonce);
+    color: var(--blanc);
+    padding: 10px 0;
+    font-size: 12px;
+}
+
+.topbar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* EN-TÊTE */
+.header {
+    background: var(--blanc);
+    padding: 20px 0;
+    border-bottom: 3px solid var(--or);
+}
+
+.header-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.logo-icon {
+    width: 85px;
+    height: 85px;
+    border: 3px solid var(--or);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 45px;
+    color: var(--vert);
+}
+
+.logo-text h1 {
+    font-family: 'Amiri Quran', 'Amiri', serif;
+    color: var(--vert);
+    font-size: clamp(25px, 4vw, 42px);
+    line-height: 1.5;
+}
+
+.logo-text h2 {
+    color: var(--vert-fonce);
+    font-size: clamp(16px, 2.5vw, 24px);
+}
+
+.logo-text p {
+    color: var(--or);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+/* NAVIGATION */
+.navbar {
+    background: var(--vert);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: var(--ombre);
+}
+
+.nav-content {
+    min-height: 62px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    list-style: none;
+}
+
+.nav-links a {
+    display: block;
+    padding: 18px 12px;
+    color: var(--blanc);
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    background: var(--or);
+    color: var(--vert-fonce);
+    border-radius: 5px;
+}
+
+.language {
+    color: var(--blanc);
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+.language a {
+    color: var(--or-clair);
+    font-weight: 600;
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    color: var(--blanc);
+    border: none;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* BANNIÈRE D'ACCUEIL */
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(90deg,
+    rgba(2, 59, 39, 0.96),
+    rgba(3, 77, 49, 0.78),
+    rgba(3, 77, 49, 0.25));
+    color: var(--blanc);
+}
+
+.hero-content {
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.hero-text {
+    max-width: 700px;
+}
+
+.bismillah {
+    font-family: 'Amiri Quran', 'Amiri', serif;
+    color: var(--or-clair);
+    font-size: clamp(30px, 5vw, 55px);
+    margin-bottom: 15px;
+    line-height: 2;
+}
+
+.hero-text h2 {
+    font-size: clamp(27px, 4vw, 43px);
+    line-height: 1.3;
+    margin-bottom: 10px;
+}
+
+.hero-text h3 {
+    font-family: 'Amiri Quran', 'Amiri', serif;
+    color: var(--or-clair);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.hero-text > p:not(.bismillah) {
+    font-size: 16px;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+/* BOUTONS */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--ombre);
+}
+
+.btn-gold {
+    background: var(--or);
+    color: var(--vert-fonce);
+    border: 2px solid var(--or);
+}
+
+.btn-gold:hover {
+    background: var(--or-clair);
+}
+
+.btn-outline {
+    border: 2px solid var(--or);
+    color: var(--blanc);
+}
+
+.btn-outline:hover {
+    background: var(--or);
+    color: var(--vert-fonce);
+}
+
+.btn-green {
+    background: var(--vert);
+    color: var(--blanc);
+    margin-top: 15px;
+}
+
+/* SECTIONS */
+.section {
+    padding: 75px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    color: var(--vert);
+    font-size: clamp(24px, 3vw, 34px);
+    margin-bottom: 10px;
+}
+
+.section-title h2::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 3px;
+    background: var(--or);
+    margin: 12px auto;
+}
+
+.section-title p {
+    color: var(--gris);
+    font-size: 14px;
+}
+
+/* DOMAINES DE FORMATION */
+.domains {
+    background: var(--blanc);
+}
+
+.domain-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.domain-card {
+    background: var(--fond);
+    border: 1px solid #eee0bc;
+    border-radius: 12px;
+    padding: 30px 18px;
+    text-align: center;
+    box-shadow: var(--ombre);
+    transition: 0.3s;
+}
+
+.domain-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--or);
+}
+
+.domain-icon {
+    font-size: 43px;
+    margin-bottom: 12px;
+}
+
+.domain-card h3 {
+    color: var(--vert);
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.domain-card p {
+    color: var(--gris);
+    font-size: 13px;
+}
+
+/* PRÉSENTATION */
+.about-content {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.about-text h3 {
+    color: var(--vert);
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    color: var(--gris);
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.about-arabic {
+    background: var(--vert);
+    color: var(--or-clair);
+    padding: 50px 20px;
+    text-align: center;
+    border: 4px double var(--or);
+    border-radius: 15px;
+    font-family: 'Amiri Quran', 'Amiri', serif;
+    font-size: 35px;
+    line-height: 2;
+}
+
+.about-arabic p {
+    font-family: 'Amiri', serif;
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+/* NIVEAUX */
+.levels {
+    background: var(--vert-clair);
+}
+
+.level-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.level-card {
+    background: var(--vert);
+    color: var(--blanc);
+    border: 2px solid var(--or);
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.level-card:hover {
+    background: var(--or);
+    color: var(--vert-fonce);
+    transform: scale(1.03);
+}
+
+/* ENSEIGNANTS */
+.teachers {
+    background: var(--blanc);
+}
+
+.teacher-placeholder,
+.gallery-placeholder {
+    background: var(--fond);
+    border: 2px dashed var(--or);
+    border-radius: 12px;
+    padding: 55px 20px;
+    text-align: center;
+    color: var(--gris);
+}
+
+/* GALERIE */
+.gallery {
+    background: var(--vert-clair);
+}
+
+/* INSCRIPTION */
+.registration {
+    background: var(--blanc);
+}
+
+.registration-content {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+    background: var(--vert);
+    color: var(--blanc);
+    padding: 40px 25px;
+    border-radius: 15px;
+    border: 3px solid var(--or);
+}
+
+.registration-content p {
+    margin-bottom: 25px;
+}
+
+/* PIED DE PAGE */
+.footer {
+    background: var(--vert-fonce);
+    color: var(--blanc);
+    padding: 50px 0 20px;
+    text-align: center;
+    border-top: 4px solid var(--or);
+}
+
+.footer h2 {
+    color: var(--or-clair);
+    font-size: 24px;
+}
+
+.footer h3 {
+    margin-bottom: 20px;
+}
+
+.footer p {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    margin-top: 30px;
+    padding-top: 20px;
+}
+
+/* RESPONSIVE : TABLETTES */
+@media (max-width: 900px) {
+
+    .domain-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-links a {
+        padding: 16px 7px;
+        font-size: 11px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* RESPONSIVE : TÉLÉPHONES */
+@media (max-width: 650px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .topbar-content {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .topbar-content p {
+        font-size: 11px;
+    }
+
+    .header {
+        padding: 15px 0;
+    }
+
+    .logo {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .logo-icon {
+        width: 65px;
+        height: 65px;
+        font-size: 35px;
+    }
+
+    .logo-text h1 {
+        font-size: 27px;
+    }
+
+    .logo-text h2 {
+        font-size: 16px;
+    }
+
+    .logo-text p {
+        font-size: 10px;
+    }
+
+    .nav-content {
+        min-height: 55px;
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+        padding: 8px 0;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        order: 3;
+        padding-bottom: 10px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 10px 15px;
+        font-size: 14px;
+        border-bottom: 1px solid rgba(255,255,255,0.15);
+    }
+
+    .language {
+        margin-left: auto;
+    }
+
+    .hero {
+        min-height: 460px;
+        background-position: center;
+    }
+
+    .hero-content {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .hero-text h2 {
+        font-size: 28px;
+    }
+
+    .hero-text h3 {
+        font-size: 25px;
+    }
+
+    .hero-text > p:not(.bismillah) {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .section {
+        padding: 50px 0;
+    }
+
+    .domain-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .level-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-arabic {
+        font-size: 27px;
+        padding: 35px 15px;
+    }
+
+    .registration-content {
+        padding: 30px 18px;
+    }
+
+}
+
+/* PETITS ÉCRANS */
+@media (max-width: 360px) {
+
+    .level-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .logo-text h1 {
+        font-size: 23px;
+    }
+
+    .hero-text h2 {
+        font-size: 24px;
+    }
+
+}
+
+.contact-section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.contact-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    min-width: 220px;
+}
+
+.contact-card a {
+    color: #087b45;
+    text-decoration: none;
+    font-weight: bold;
+}
+.logo-centre {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+/* LOGO DU CENTRE ISLAMIQUE */
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.logo-centre {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+/* BOUTON WHATSAPP FLOTTANT */
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 25px;
+    right: 25px;
+    background: #25D366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    z-index: 9999;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    background: #128C7E;
+}
+
+/* BOUTON WHATSAPP FLOTTANT */
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 25px;
+    right: 25px;
+    background: #25D366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    z-index: 9999;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    background: #128C7E;
+}
+
+/* MESSAGE WHATSAPP */
+.whatsapp-box {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.whatsapp-message {
+    background: white;
+    color: #14532d;
+    padding: 12px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+/* ANIMATION DU BOUTON */
+.whatsapp-float {
+    position: static;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background: #25D366;
+    color: white;
+    border-radius: 50%;
+    font-size: 35px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    animation: whatsappPulse 2s infinite;
+}
+
+@keyframes whatsappPulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(37,211,102,0.6);
+    }
+    70% {
+        box-shadow: 0 0 0 15px rgba(37,211,102,0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(37,211,102,0);
+    }
+}
+
+@media (max-width: 600px) {
+    .whatsapp-message {
+        font-size: 11px;
+        padding: 9px 11px;
+    }
+}
+
+/* POLICE CORANIQUE POUR TOUS LES TEXTES ARABES */
+[lang="ar"],
+[dir="rtl"] {
+    font-family: 'Amiri Quran', 'Amiri', serif;
+    direction: rtl;
+    line-height: 2;
+    text-align: right;
+}
+
+/* ARABE DANS LES CARTES ENSEIGNANTS */
+.teacher-card [lang="ar"] {
+    font-family: 'Amiri Quran', serif;
+    font-size: 23px;
+    color: var(--vert);
+}
+
+/* CARTES DES ENSEIGNANTS */
+
+.teacher-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 380px));
+    justify-content: center;
+    gap: 25px;
+}
+
+.teacher-card {
+    background: white;
+    border: 2px solid var(--or);
+    border-radius: 16px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: var(--ombre);
+}
+
+.teacher-avatar {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    border: 4px solid var(--or);
+    object-fit: cover;
+    object-position: center 35%;
+    display: block;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.teacher-name {
+    color: var(--vert);
+    font-size: 20px;
+    margin-bottom: 22px;
+}
+
+.teacher-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    text-align: left;
+    border-top: 1px solid #e8dfc9;
+    padding: 15px 0;
+    gap: 12px;
+}
+
+.teacher-fr,
+.teacher-ar {
+    padding: 5px;
+}
+
+.teacher-fr strong,
+.teacher-ar strong {
+    color: var(--vert);
+    display: block;
+    margin-bottom: 8px;
+}
+
+.teacher-ar {
+    text-align: right;
+    direction: rtl;
+    font-family: 'Amiri Quran', 'Amiri', serif;
+    font-size: 20px;
+    line-height: 2;
+}
+
+.teacher-footer {
+    border-top: 2px solid var(--or);
+    padding-top: 15px;
+    margin-top: 15px;
+    color: var(--vert);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+@media (max-width: 400px) {
+    .teacher-card {
+        padding: 15px;
+    }
+
+    .teacher-row {
+        gap: 5px;
+    }
+}
+.teacher-name span {
+    display: block;
+}
+
+.teacher-name span[lang="ar"] {
+    font-family: 'Amiri Quran', serif;
+    font-size: 30px;
+    margin-bottom: 5px;
+    direction: rtl;
+}
+
+/* FORMULAIRE D'INSCRIPTION */
+
+.form-inscription {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border: 2px solid var(--or);
+    border-radius: 15px;
+    box-shadow: var(--ombre);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: var(--vert);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    width: 100%;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: var(--or);
+}
+
+.btn-whatsapp {
+    grid-column: 1 / -1;
+    background: #25D366;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-whatsapp:hover {
+    background: #128C7E;
+}
+
+.form-note {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: var(--gris);
+    font-size: 12px;
+}
+
+@media(max-width: 650px) {
+    .form-inscription {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+}
+
+/* =================================
+   SÉLECTEUR DE LANGUE
+================================= */
+
+.language {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.lang-btn {
+    background: transparent;
+    color: var(--or-clair);
+    border: 1px solid transparent;
+    padding: 7px 10px;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.lang-btn:hover,
+.lang-btn.active {
+    background: var(--or);
+    color: var(--vert-fonce);
+    border-color: var(--or-clair);
+}
+
+/* =================================
+   AFFICHAGE EN LANGUE ARABE
+================================= */
+
+html[dir="rtl"] body {
+    direction: rtl;
+    text-align: right;
+    font-family: 'Amiri', serif;
+}
+
+html[dir="rtl"] .nav-links,
+html[dir="rtl"] .nav-content,
+html[dir="rtl"] .topbar-content {
+    direction: rtl;
+}
+
+html[dir="rtl"] .hero {
+    background:
+        linear-gradient(270deg,
+        rgba(2, 59, 39, 0.96),
+        rgba(3, 77, 49, 0.78),
+        rgba(3, 77, 49, 0.25)),
+        url("images/accueil.jpg") center/cover no-repeat;
+}
+
+html[dir="rtl"] .hero-text {
+    text-align: right;
+}
+
+html[dir="rtl"] .form-inscription {
+    direction: rtl;
+}
+
+html[dir="rtl"] .form-group label,
+html[dir="rtl"] .form-group input,
+html[dir="rtl"] .form-group select {
+    text-align: right;
+}
+
+html[dir="rtl"] .contact-container {
+    direction: rtl;
+}
+
+
+
+/* VERSION TELEPHONE */
+@media (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .gallery-grid img {
+        width: 100%;
+        height: auto;
+        max-height: 200px;
+        object-fit: contain;
+    }
+}
+
+
+
+/* VERSION TELEPHONE */
+@media (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .gallery-grid img {
+        height: 120px;
+    }
+}
+
+/* GALERIE PHOTOS */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* VERSION TELEPHONE */
+@media (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .gallery-grid img {
+        height: 120px;
+    }
+}
+
+/* GALERIE PHOTOS - AFFICHAGE SANS COUPURE */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    align-items: start;
+}
+
+.gallery-grid img {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+    border-radius: 10px;
+}
+
+/* TELEPHONE */
+@media (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .gallery-grid img {
+        height: auto !important;
+        max-height: none !important;
+        object-fit: contain !important;
+    }
+}
+/* OPTIMISATION DE L'EN-TÊTE MOBILE */
+@media (max-width: 650px) {
+
+    .header {
+        padding: 10px 0;
+    }
+
+    .logo-centre {
+        width: 75px;
+        height: 75px;
+    }
+
+    .logo {
+        gap: 5px;
+    }
+
+    .logo-text h1 {
+        font-size: 23px;
+    }
+
+    .logo-text h2 {
+        font-size: 14px;
+    }
+
+    .logo-text p {
+        font-size: 9px;
+    }
+
+    .whatsapp-message {
+        display: none;
+    }
+}
+
+
+
